@@ -1,4 +1,4 @@
-// File: servico-gestao/src/infra/web/index.js
+// File: servico-gestao/src/infra/web/AppRouter.js
 const express = require('express');
 
 class AppRouter {
