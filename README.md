@@ -1,12 +1,14 @@
 # Sistema de Controle de Planos de Operadora v2.0 📡
 
+> 🎓 **Projeto acadêmico — PUCRS** (Desenvolvimento de Sistemas Backend, Fase 2).
+> Evolução da [versão 1 (monolito)](https://github.com/FelipeZag0/gestao-operadora) para uma arquitetura de microserviços.
+
 Sistema de gerenciamento de clientes, planos e assinaturas para operadoras. Projeto desenvolvido seguindo os princípios da Arquitetura Limpa e SOLID, com arquitetura de microserviços para maior escalabilidade e manutenibilidade.
 
 ---
 
 ## 🛠 Tecnologias Utilizadas
 
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -68,7 +70,15 @@ PORT=3001
 PORT=3002
 ```
 
-### Iniciar os Serviços
+### Iniciar com Docker Compose
+
+```bash
+docker compose up --build
+```
+
+Sobe o PostgreSQL e os três serviços (portas 3000, 3001 e 3002), executando as migrações automaticamente.
+
+### Iniciar os Serviços manualmente
 
 Execute cada serviço em terminais separados:
 ```bash
@@ -168,3 +178,10 @@ Esta versão 2.0 traz:
 - Banco de dados relacional com Sequelize
 - Cache em memória para planos ativos
 - Validações robustas em todas as camadas
+
+---
+
+## 📄 Documentação
+
+- [Relatório do projeto (PDF)](docs/relatorio.pdf)
+- [Coleção Postman](docs/postman-collection.json)
